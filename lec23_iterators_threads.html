@@ -1475,17 +1475,7 @@ true
 15
 97 No such thing
 3,1,4,1,5,9, No such thing
-false</code></pre> <p><strong>Things to notice across all four parts.</strong> This one question tests three separate iterator facts: an exhausted iterator stays exhausted (h), a partly consumed element can vanish without being printed (i), and two iterators from one collection are independent objects (j). If you can explain all three you can do any version of this question.</p> </div></details> </div> <div class="box warn"> <div class="hd">Warning<span class="tag">&mdash; a discrepancy in the circulating practice set</span></div> <div class="bd"> <p>The version of this problem in both <code>Exam 3 Practice Problems</code> and <code>Final Practice Problems</code> builds <code>a2</code> with the calls</p> <pre><code class="language-java">a2.add(1);
-a2.add(4);
-a2.add(5);
-a2.add(9);
-a2.add(2);
-a2.add(6);</code></pre> <p>which, on top of the <code>3</code> already there, gives the list <code>3, 1, 4, 5, 9, 2, 6</code>. Run <em>that</em> version and line (c) prints <code>3145926</code> and line (i) prints <code>3,1,4,5,9,2, No such thing</code>.</p> <p>The posted answer key gives <code>3141592</code> and <code>3,1,4,1,5,9, No such thing</code> &mdash; the digits of &pi; &mdash; which is what you get if the calls are</p> <pre><code class="language-java">a2.add(1);
-a2.add(4);
-a2.add(1);
-a2.add(5);
-a2.add(9);
-a2.add(2);</code></pre> <p>The list above uses the second version, so that the worked answers match the key you can check yourself against. Either way the <em>method</em> is identical, and that is what is being examined: count the <code>next()</code> calls, note that the list has an odd length, and work out where the loop runs out.</p> </div> </div> <h3>Problem 4 &mdash; An iterable <code>Bag</code> <span class="muted">(added for these notes)</span></h3> <p>Write a class <code>Bag&lt;T&gt;</code> that stores items in a linked chain of <code>Node&lt;T&gt;</code> objects and can be used directly in a for-each loop, so that this driver works:</p> <pre><code class="language-java">Bag&lt;String&gt; b = new Bag&lt;&gt;();
+false</code></pre> <p><strong>Things to notice across all four parts.</strong> This one question tests three separate iterator facts: an exhausted iterator stays exhausted (h), a partly consumed element can vanish without being printed (i), and two iterators from one collection are independent objects (j). If you can explain all three you can do any version of this question.</p> </div></details> </div> <div class="box warn"> <div class="hd">Warning<span class="tag">&mdash; a discrepancy in the circulating practice set</span></div> <div class="bd"> <p>The version of this problem in both <code>Exam 3 Practice Problems</code> and <code>Final Practice Problems</code> builds <code>a2</code> with the calls</p> <pre><code class="language-java">a2.add(1); a2.add(4); a2.add(5); a2.add(9); a2.add(2); a2.add(6);</code></pre> <p>which, on top of the <code>3</code> already there, gives the list <code>3, 1, 4, 5, 9, 2, 6</code>. Run <em>that</em> version and line (c) prints <code>3145926</code> and line (i) prints <code>3,1,4,5,9,2, No such thing</code>.</p> <p>The posted answer key gives <code>3141592</code> and <code>3,1,4,1,5,9, No such thing</code> &mdash; the digits of &pi; &mdash; which is what you get if the calls are</p> <pre><code class="language-java">a2.add(1); a2.add(4); a2.add(1); a2.add(5); a2.add(9); a2.add(2);</code></pre> <p>The list above uses the second version, so that the worked answers match the key you can check yourself against. Either way the <em>method</em> is identical, and that is what is being examined: count the <code>next()</code> calls, note that the list has an odd length, and work out where the loop runs out.</p> </div> </div> <h3>Problem 4 &mdash; An iterable <code>Bag</code> <span class="muted">(added for these notes)</span></h3> <p>Write a class <code>Bag&lt;T&gt;</code> that stores items in a linked chain of <code>Node&lt;T&gt;</code> objects and can be used directly in a for-each loop, so that this driver works:</p> <pre><code class="language-java">Bag&lt;String&gt; b = new Bag&lt;&gt;();
 b.add("apples");
 b.add("pears");
 b.add("plums");
@@ -1659,7 +1649,7 @@ public class Filter {
 </div>
 
 <nav class="pagenav">
-<span class="disabled"><div class="dir">&larr; Previous</div><div class="ttl">Lecture 22 &mdash; Generics</div><div class="pending">posts Thu Dec 3</div></span>
+<a href="lec22_generics.html"><div class="dir">&larr; Previous</div><div class="ttl">Lecture 22 &mdash; Generics</div></a>
 <span class="disabled next"><div class="dir">Next &rarr;</div><div class="ttl">Review 3 &mdash; Final Exam Review</div><div class="pending">posts Thu Dec 10</div></span>
 </nav>
 <footer class="pf">CSCI 212 &middot; Object-Oriented Programming in Java &middot; Queens College, CUNY</footer>
